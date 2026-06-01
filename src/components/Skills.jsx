@@ -19,10 +19,10 @@ import {
   SiCplusplus,
   SiFastapi,
   SiMysql,
-  SiFirebase,
   SiDocker,
   SiGithubactions,
   SiLinux,
+  SiFirebase,
 } from 'react-icons/si';
 
 const Skills = () => {
@@ -37,7 +37,7 @@ const Skills = () => {
         { name: 'Java', icon: <FaJava />, color: '#007396' },
         { name: 'Python', icon: <FaPython />, color: '#3776AB' },
         { name: 'Dart', icon: <SiDart />, color: '#0175C2' },
-        { name: 'SQL', icon: null, color: '#336791' },
+        // { name: 'SQL', icon: null, color: '#336791' },
       ],
     },
     {
@@ -81,6 +81,7 @@ const Skills = () => {
         { name: 'Git', icon: <FaGitAlt />, color: '#F05032' },
         { name: 'GitHub', icon: <FaGithub />, color: '#e2e8f0' },
         { name: 'Postman', icon: <SiPostman />, color: '#FF6C37' },
+        { name: 'Firebase', icon: <SiFirebase />, color: '#FFCA28' },
       ],
     },
     {
@@ -117,7 +118,7 @@ const Skills = () => {
 
   return (
     <section id="skills" className="py-24 max-w-7xl mx-auto relative z-10">
-      <motion.h2 
+      <motion.h2
         initial={{ opacity: 0, x: -20 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true, amount: 0.2 }}
@@ -126,7 +127,7 @@ const Skills = () => {
         Technical Skills
       </motion.h2>
 
-      <motion.div 
+      <motion.div
         variants={containerVariants}
         initial="hidden"
         whileInView="visible"
@@ -134,8 +135,8 @@ const Skills = () => {
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10"
       >
         {skillCategories.map((category) => (
-          <motion.article 
-            key={category.title} 
+          <motion.article
+            key={category.title}
             variants={cardVariants}
             className="glass-card p-7 sm:p-8 relative overflow-hidden group flex flex-col min-h-[200px]"
           >
@@ -155,20 +156,20 @@ const Skills = () => {
 
             <ul className="space-y-3 flex-1 list-none p-0 m-0">
               {category.skills.map((skill) => (
-                <li 
+                <li
                   key={skill.name}
                   className="flex items-center gap-3 cursor-default group/skill transition-transform duration-200 hover:translate-x-1"
                 >
                   {skill.icon ? (
-                    <span 
-                      style={{ color: skill.color }} 
+                    <span
+                      style={{ color: skill.color }}
                       className="text-lg transition-all duration-300 group-hover/skill:scale-125 group-hover/skill:drop-shadow-[0_0_8px_currentColor]"
                     >
                       {skill.icon}
                     </span>
                   ) : (
-                    <span 
-                      className="w-2 h-2 rounded-full shrink-0 transition-all duration-300 group-hover/skill:scale-150 group-hover/skill:shadow-[0_0_10px]" 
+                    <span
+                      className="w-2 h-2 rounded-full shrink-0 transition-all duration-300 group-hover/skill:scale-150 group-hover/skill:shadow-[0_0_10px]"
                       style={{ background: skill.color, '--tw-shadow-color': skill.color }}
                     />
                   )}

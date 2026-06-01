@@ -41,7 +41,7 @@ const Hero = () => {
       />
 
       {/* Status badge */}
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.5 }}
@@ -54,7 +54,7 @@ const Hero = () => {
         <span className="text-sm font-mono text-slate-light">Open to Opportunities</span>
       </motion.div>
 
-      <motion.p 
+      <motion.p
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.6 }}
@@ -62,8 +62,8 @@ const Hero = () => {
       >
         Hi, my name is
       </motion.p>
-      
-      <motion.h1 
+
+      <motion.h1
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.7, type: "spring" }}
@@ -71,8 +71,8 @@ const Hero = () => {
       >
         Varshit<span className="gradient-text">.</span>
       </motion.h1>
-      
-      <motion.h2 
+
+      <motion.h2
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.8, type: "spring" }}
@@ -80,11 +80,11 @@ const Hero = () => {
       >
         <span className="text-transparent bg-clip-text bg-linear-to-r from-slate-lightest to-slate/40">I build the </span>
         <span className="gradient-text">future</span>
-        <span className="text-transparent bg-clip-text bg-linear-to-r from-slate-lightest to-slate/40"> of web.</span>
+        <span className="text-transparent bg-clip-text bg-linear-to-r from-slate-lightest to-slate/40"> of softwares.</span>
       </motion.h2>
 
       {/* Typewriter */}
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.9 }}
@@ -94,8 +94,8 @@ const Hero = () => {
         <span>{displayText}</span>
         <span className="animate-pulse ml-1 text-accent font-light">|</span>
       </motion.div>
-      
-      <motion.p 
+
+      <motion.p
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 1 }}
@@ -104,25 +104,25 @@ const Hero = () => {
         Computer Science @ IIIT Kota.<br />
         Full-Stack & Mobile Developer. Building products that ship from idea to production.{' '}
       </motion.p>
-      
-      <motion.div 
+
+      <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 1.1 }}
         className="flex flex-col sm:flex-row items-center gap-6"
       >
-        <motion.a 
+        <motion.a
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          href="#projects" 
+          href="#projects"
           className="glow-btn text-center min-w-[200px]"
         >
           View My Work
         </motion.a>
-        <motion.a 
+        <motion.a
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          href="#contact" 
+          href="#contact"
           className="btn-outline text-sm px-10 py-4 text-center min-w-[200px]"
         >
           Get In Touch
