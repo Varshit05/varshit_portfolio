@@ -7,13 +7,13 @@ import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Footer from './components/Footer';
 import ParticleBackground from './components/ParticleBackground';
-import CustomCursor from './components/CustomCursor';
+// import CustomCursor from './components/CustomCursor';
 import ScrollProgress from './components/ScrollProgress';
 
 function App() {
   return (
     <div className="App relative">
-      <CustomCursor />
+      {/* <CustomCursor /> */}
       <ParticleBackground />
       <ScrollProgress />
       <Header />

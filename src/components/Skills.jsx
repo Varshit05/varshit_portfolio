@@ -18,11 +18,13 @@ import {
   SiDart,
   SiCplusplus,
   SiFastapi,
-  SiMysql,
+  SiPostgresql,
   SiDocker,
   SiGithubactions,
   SiLinux,
   SiFirebase,
+  SiTypescript,
+  SiRedis
 } from 'react-icons/si';
 
 const Skills = () => {
@@ -34,10 +36,10 @@ const Skills = () => {
       skills: [
         { name: 'C++', icon: <SiCplusplus />, color: '#00599C' },
         { name: 'JavaScript', icon: <SiJavascript />, color: '#F7DF1E' },
+        { name: 'TypeScript', icon: <SiTypescript />, color: '#2D79C3' },
         { name: 'Java', icon: <FaJava />, color: '#007396' },
         { name: 'Python', icon: <FaPython />, color: '#3776AB' },
         { name: 'Dart', icon: <SiDart />, color: '#0175C2' },
-        // { name: 'SQL', icon: null, color: '#336791' },
       ],
     },
     {
@@ -57,7 +59,8 @@ const Skills = () => {
       icon: '🗄️',
       barClass: 'from-accent-secondary to-accent-cyan',
       skills: [
-        { name: 'MySQL', icon: <SiMysql />, color: '#4479A1' },
+        { name: 'PostgreSQL', icon: <SiPostgresql />, color: '#4479A1' },
+        { name: 'Redis', icon: <SiRedis />, color: '#47A248' },
         { name: 'MongoDB', icon: <SiMongodb />, color: '#47A248' },
         { name: 'Firestore', icon: <SiFirebase />, color: '#FFCA28' },
       ],

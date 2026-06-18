@@ -8,8 +8,8 @@ const Experience = () => {
       role: 'Software Developer Intern',
       period: 'Mar 2026 — Present',
       duties: [
-        'Build and ship full-stack features across the MERN stack and Flutter, including server-side pagination that reduced catalog load time by 40% and improved scalability for large product datasets.',
-        'Integrate RESTful APIs and translate Figma designs into pixel-perfect Flutter and React components, with JWT-based authentication and role-based access control.',
+        'Build and ship full-stack features across the MERN stack and Flutter, implementing server-side pagination that reduced catalog load time by 40% and improved scalability for large product datasets.',
+        'Integrate RESTful APIs and translate Figma designs into pixel-perfect Flutter and React components, enforcing JWT-based authentication and role-based access control.',
       ],
     },
     {
@@ -17,9 +17,8 @@ const Experience = () => {
       role: 'Freelance Full-Stack Developer',
       period: 'Dec 2025 — Feb 2026',
       duties: [
-        'Engineered a production-ready B2B platform on the MERN stack, turning client requirements into 20+ features including vendor profiles and product discovery.',
-        'Ran six feedback cycles with the client, refactoring React state management and resolving 15+ UX friction points for an on-time production deployment.',
-        'Optimized query logic and data structures to improve backend throughput by about 30%.',
+        'Engineered a production-ready B2B platform translating client requirements into a full-featured marketplace with role-based portals for vendors, buyers, and admins.',
+        'Iterated through 6 feedback cycles, resolving 15+ UX friction points and delivering within the agreed timeline.',
       ],
     },
   ];

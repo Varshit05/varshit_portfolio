@@ -11,28 +11,27 @@ const hasExternalLink = (link) => {
 const Projects = () => {
   const projects = [
     {
+      title: 'Distributed Task Scheduler',
+      description:
+        'Engineered a fault-tolerant distributed task scheduler using Node.js, TypeScript, and Redis Streams, achieving 200 tasks/sec throughput across 3 clustered worker nodes. Architected a DAG workflow engine with cycle detection for complex task pipelines, self-healing failure recovery, and rate limiting with a Dead Letter Queue (DLQ) via atomic Redis Lua scripts, featuring a React dashboard for real-time monitoring.',
+      tech: ['Node.js', 'TypeScript', 'Express.js', 'PostgreSQL', 'Prisma ORM', 'Redis', 'React', 'Docker'],
+      github: 'https://github.com/Varshit05/Distributed-Task-Queue',
+      featured: true,
+    },
+    {
       title: 'SupplyMela',
       description:
-        'Freelance B2B marketplace on React and Node.js/Express with Cloudinary for media, a centralized admin portal for vendor KYC and trust ratings, and deployment on Vercel and Render with custom domain mapping.',
-      tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Cloudinary', 'Tailwind CSS'],
-      link: 'http://supplymela.com/',
+        'Built a secure and scalable B2B marketplace featuring Admin, Vendor, and Buyer portals with KYC verification, trust-based vendor onboarding, product discovery, RFQ creation, and end-to-end RFQ tracking workflows. Implemented JWT-based authentication, role-based access control, advanced search/filtering, an analytics dashboard, and real-time profile auditing. Containerized and deployed backend services with custom domain configurations.',
+      tech: ['React', 'TypeScript', 'Node.js', 'Express.js', 'MongoDB', 'Docker'],
+      link: 'https://www.supplymela.com/',
       github: 'https://github.com/Varshit05/SupplyMela',
-      featured: true,
     },
     {
       title: 'Skill-Swap',
       description:
-        'Flutter app for real-time skill exchange with scalable NoSQL models in Firebase, supporting 500+ active users with instant sync, Firebase Auth, and advanced Firestore queries for profiles and filtering.',
-      tech: ['Flutter', 'Firebase', 'Firestore', 'Dart'],
+        'Developed a mobile application using Flutter enabling real-time skill exchange, designing scalable NoSQL data models in Firebase to support 500+ active users with instant synchronization. Implemented robust Firebase Authentication and advanced Firestore querying for granular profile visibility controls and real-time filtering.',
+      tech: ['Flutter', 'Dart', 'Firebase', 'Riverpod'],
       github: 'https://github.com/Varshit05/Swap-Skill',
-    },
-    {
-      title: 'Expense Tracker',
-      description:
-        'Full-stack MERN financial dashboard with tuned React state for faster initial loads, a secure Express API with JWT auth, and Chart.js for live analytics.',
-      tech: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Chart.js'],
-      link: 'https://expense-tracker-gamma-mauve.vercel.app/',
-      github: 'https://github.com/Varshit05/expense-tracker',
     },
   ];
 
@@ -110,18 +109,24 @@ const Projects = () => {
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   href={featured.github} 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-2 text-slate-light hover:text-white transition-colors text-sm font-mono"
                 >
                   <FaGithub className="text-lg" /> Code
                 </motion.a>
-                <motion.a 
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  href={featured.link} 
-                  className="flex items-center gap-2 text-slate-light hover:text-accent transition-colors text-sm font-mono"
-                >
-                  <FaExternalLinkAlt className="text-sm" /> Live Demo
-                </motion.a>
+                {hasExternalLink(featured.link) && (
+                  <motion.a 
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    href={featured.link} 
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-slate-light hover:text-accent transition-colors text-sm font-mono"
+                  >
+                    <FaExternalLinkAlt className="text-sm" /> Live Demo
+                  </motion.a>
+                )}
               </div>
             </div>
 

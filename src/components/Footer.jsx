@@ -40,7 +40,7 @@ const Footer = () => {
       <div className="absolute top-1/3 right-0 w-64 h-64 bg-accent-secondary/5 blur-[100px] rounded-full pointer-events-none" />
 
       <div className="relative z-10 py-24 flex flex-col items-center justify-center px-6">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -55,15 +55,15 @@ const Footer = () => {
           >
             What's Next?
           </motion.span>
-          
+
           <h3 className="text-white text-4xl md:text-6xl font-black font-display mb-6 tracking-tighter leading-tight">
-            Let's <span className="gradient-text">Connect</span><span className="text-accent">!</span>
+            Let's Connect!
           </h3>
           <p className="text-slate-light text-lg mb-10 leading-relaxed">
-            I'm currently looking for new opportunities and my inbox is always open. 
+            I'm currently looking for new opportunities and my inbox is always open.
             Whether you have a question or just want to say hi, I'll try my best to get back to you!
           </p>
-          
+
           <motion.div
             className="relative inline-block rounded-full transition-transform duration-200 hover:scale-[1.05] active:scale-[0.98]"
             style={{ animation: 'pulse-glow 3s ease-in-out infinite' }}
@@ -88,7 +88,7 @@ const Footer = () => {
 
         <div className="flex gap-4 mb-16 relative z-10">
           {socials.map((social, i) => (
-            <motion.a 
+            <motion.a
               key={social.name}
               initial={{ opacity: 0, scale: 0 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -110,8 +110,8 @@ const Footer = () => {
             </motion.a>
           ))}
         </div>
-        
-        <motion.div 
+
+        <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
