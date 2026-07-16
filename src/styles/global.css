@@ -1,10 +1,11 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
 
 @theme {
-  --color-navy: #0a0f1a;
-  --color-navy-alt: #0e1424;
-  --color-navy-light: #141c2e;
-  --color-navy-lightest: #1e2a42;
+  --color-navy: #1a1a18;
+  --color-navy-alt: #222220;
+  --color-navy-light: #2a2a28;
+  --color-navy-lightest: #373734;
 
   --color-slate: #8492a6;
   --color-slate-light: #c0ccda;
@@ -22,6 +23,9 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-cta: #3B82F6;
+  --color-cta-hover: #2563EB;
 }
 
 /* ===== Keyframes ===== */
@@ -199,7 +203,7 @@
     padding: 0.875rem 2rem;
     border: 2px solid transparent;
     background: linear-gradient(var(--color-navy), var(--color-navy)) padding-box,
-      linear-gradient(135deg, var(--color-accent-cyan), var(--color-accent-secondary)) border-box;
+      linear-gradient(135deg, var(--color-cta), rgba(59, 130, 246, 0.3)) border-box;
 
     color: var(--color-slate-lightest);
     border-radius: 9999px;
@@ -217,17 +221,17 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, var(--color-accent), var(--color-accent-secondary));
+    background: linear-gradient(135deg, var(--color-cta), var(--color-cta-hover));
     opacity: 0;
     transition: opacity 0.4s ease;
     border-radius: 9999px;
   }
 
   .btn-outline:hover {
-    background: linear-gradient(135deg, var(--color-accent-cyan), var(--color-accent-secondary));
+    background: var(--color-cta-hover);
     transform: scale(1.05) translateY(-2px);
-    box-shadow: 0 20px 40px -12px rgba(6, 182, 212, 0.4),
-      0 0 30px rgba(139, 92, 246, 0.2);
+    box-shadow: 0 20px 40px -12px rgba(37, 99, 235, 0.4),
+      0 0 30px rgba(37, 99, 235, 0.2);
     color: white;
   }
 
@@ -243,7 +247,7 @@
 
   .glow-btn {
     padding: 1rem 2.5rem;
-    background: linear-gradient(135deg, var(--color-accent-cyan), var(--color-accent-secondary));
+    background: var(--color-cta);
     color: white;
     border: none;
     border-radius: 9999px;
@@ -252,13 +256,14 @@
     font-weight: 700;
     cursor: pointer;
     transition: all 0.4s ease;
-    box-shadow: 0 8px 30px -8px rgba(6, 182, 212, 0.5);
+    box-shadow: 0 8px 30px -8px rgba(59, 130, 246, 0.4);
   }
 
   .glow-btn:hover {
+    background: var(--color-cta-hover);
     transform: translateY(-3px) scale(1.03);
-    box-shadow: 0 20px 50px -12px rgba(6, 182, 212, 0.6),
-      0 0 40px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 20px 50px -12px rgba(37, 99, 235, 0.5),
+      0 0 40px rgba(37, 99, 235, 0.2);
   }
 
   /* ===== Glass Card ===== */
@@ -389,4 +394,53 @@
   .timeline-dot {
     left: calc(50% - 7px);
   }
+}
+
+/* ===== 3D Skills Carousel & Glass/Grain Effects ===== */
+.font-serif {
+  font-family: 'Playfair Display', Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+.perspective-1000 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.grain-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.skills-card-glow {
+  box-shadow: 0 0 40px -10px rgba(59, 130, 246, 0.15), 
+              inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.skills-card-glow-active {
+  box-shadow: 0 0 50px -5px rgba(59, 130, 246, 0.25), 
+              0 0 20px -5px rgba(139, 92, 246, 0.15), 
+              inset 0 1px 1.5px rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.aurora-spot {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.15;
+  pointer-events: none;
+  mix-blend-mode: screen;
 }
